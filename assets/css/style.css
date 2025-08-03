@@ -1,0 +1,71 @@
+body{
+ background-color: #f0f0f2;
+}
+.collapse-section .collapse-area{
+ width: 70%;
+ background-color: white;
+ border-radius: 10px;
+ padding-block: 10px;
+ padding-inline: 20px;
+ box-shadow: 0px 0px 10px 5px rgba(128, 128, 128, 0.107);
+}
+.collapse-section .collapse-area .collapse-title{
+ height: 50px;
+ display: flex;
+ align-items: center;
+ 
+}
+.collapse-section .collapse-area .collapse-title .btn{
+ font-size: 25px;
+ font-weight: bold;
+ font-weight: 500;
+ transition: 0.4s;
+}
+.collapse-section .collapse-area .collapse-title .btn:hover{
+ color: green;
+}
+.collapse-section .collapse-area .collapse-title .btn i{
+ font-size: 20px;
+ color: rgb(173, 173, 173);
+}
+.collapse-section .collapse-area .collapse-title  span a i{
+ color: black;
+ transition: 0.4s;
+}
+.collapse-section .collapse-area .collapse-title  span a i:hover{
+ color: green;
+}
+.collapse-section .collapse-body .timeline-event{
+ display: flex;
+}
+.collapse-section .collapse-body .timeline-event .event-icon{
+ width: 100px;
+ display: flex;
+ justify-content: center;
+ position: relative;
+ padding-inline: 25px ;
+}
+.collapse-section .collapse-body .timeline-event .event-icon::before{
+ content: "";
+ position: absolute;
+ top: 60px;
+ width: 2px;
+ height: 50px;
+ border-radius: 3px;
+ background-color: rgb(206, 206, 206);
+}
+.collapse-section .collapse-body .timeline-event .event-icon .icon{
+ width: 50px;
+ height: 50px;
+ background-color: rgb(230, 230, 230);
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+.collapse-section .collapse-body .timeline-event .event-detail{
+ width: 500px;
+}
+.collapse-section .collapse-body .timeline-event .event-detail span{
+ font-size: 14px;
+}
